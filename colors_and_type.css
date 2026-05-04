@@ -1,0 +1,137 @@
+/* =====================================================================
+   XP Micrographics — design tokens
+   Import once: <link rel="stylesheet" href="/colors_and_type.css">
+   Everything is on a 1 px integer grid. No fluid scales.
+   ===================================================================== */
+
+@font-face {
+  font-family: "VT323";
+  src: url("./fonts/VT323-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Luna chrome (XP titlebar / taskbar / start) ----------- */
+  --luna-blue-1:        #0058e6;   /* active titlebar top */
+  --luna-blue-2:        #3f8cf3;   /* active titlebar mid */
+  --luna-blue-3:        #1f66d9;   /* active titlebar bottom */
+  --luna-blue-edge:     #003c9d;   /* titlebar 1px hard edge */
+  --luna-inactive-1:    #7a96df;   /* inactive titlebar */
+  --luna-inactive-2:    #b9c9ef;
+  --taskbar-1:          #245edc;
+  --taskbar-2:          #3a6ea5;
+  --taskbar-edge:       #0c2c8a;
+  --start-green-1:      #388438;
+  --start-green-2:      #6fbf6f;
+  --start-green-edge:   #2c6a2c;
+
+  /* ---------- Surface (window body, button face) ------------------- */
+  --bone:               #ece9d8;   /* the canonical XP window body */
+  --bone-button:        #efede0;
+  --bone-deep:          #d6d3c4;
+  --bone-shadow:        #aca899;
+
+  /* ---------- Desktop ---------------------------------------------- */
+  --desktop-teal:       #3a6ea5;
+  --desktop-black:      #000000;
+
+  /* ---------- 1-bit ink + CMYK micrographic accents ---------------- */
+  --ink-black:          #000000;
+  --ink-white:          #ffffff;
+  --cmyk-cyan:          #00a8e8;
+  --cmyk-magenta:       #e63995;
+  --cmyk-yellow:        #ffd400;
+  --cmyk-key:           #000000;
+
+  /* ---------- Selection / focus ------------------------------------ */
+  --select-blue:        #316ac5;
+  --select-text:        #ffffff;
+  --focus-ring:         1px dotted #000000;
+
+  /* ---------- Bevel parts (compose into raised/sunken) ------------- */
+  --bevel-light:        #ffffff;   /* top + left highlight */
+  --bevel-mid:          #aca899;   /* outer mid */
+  --bevel-dark:         #808080;   /* bottom + right shadow */
+  --bevel-deepest:      #404040;   /* outermost dark */
+
+  /* ---------- Semantic --------------------------------------------- */
+  --error:              #c42b1c;
+  --warn:               #f2c811;
+  --success:            #107c10;
+  --info:               #0078d4;
+
+  /* ---------- Drop shadow (windows) -------------------------------- */
+  --window-shadow:      4px 4px 0 rgba(0,0,0,0.5);
+
+  /* ---------- Type ------------------------------------------------- */
+  --font-ui:            Tahoma, "MS Sans Serif", Geneva, Verdana, sans-serif;
+  --font-pixel:         "VT323", "Press Start 2P", "Lucida Console", monospace;
+  --font-mono:          "Lucida Console", Consolas, "Courier New", monospace;
+
+  --fs-chrome:          11px;     /* menu items, titlebar, taskbar labels */
+  --fs-body:            13px;
+  --fs-title:           16px;     /* window titlebar text size in our system */
+  --fs-h1:              22px;
+  --fs-h2:              18px;
+  --fs-pixel-display:   48px;     /* hero numerals only */
+  --fs-mono:            12px;
+
+  --lh-tight:           1.1;
+  --lh-body:            1.35;
+
+  /* ---------- Spacing (4px base, hard pixel grid) ------------------ */
+  --space-1:            2px;
+  --space-2:            4px;
+  --space-3:            8px;
+  --space-4:            12px;
+  --space-5:            16px;
+  --space-6:            24px;
+  --space-7:            32px;
+  --space-8:            48px;
+
+  /* ---------- Radii ------------------------------------------------ */
+  --radius-window-top:  3px;       /* the only allowed radius */
+  --radius-square:      0;
+
+  /* ---------- Timing ----------------------------------------------- */
+  --ease-linear-out:    cubic-bezier(0, 0, 0, 1);
+  --ease-step:          steps(8, end);
+  --t-fast:             100ms;
+  --t-base:             200ms;
+}
+
+/* =====================================================================
+   Composed bevels — apply via `border` shorthand below.
+   Raised (button/panel up):    light/light on top-left, dark/dark bottom-right
+   Sunken (text field down):    dark/dark on top-left, light/light bottom-right
+   ===================================================================== */
+.bevel-raised {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--bevel-light) var(--bevel-deepest) var(--bevel-deepest) var(--bevel-light);
+  box-shadow:
+    inset  1px  1px 0 var(--bevel-light),
+    inset -1px -1px 0 var(--bevel-dark);
+  background: var(--bone-button);
+}
+.bevel-sunken {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--bevel-deepest) var(--bevel-light) var(--bevel-light) var(--bevel-deepest);
+  box-shadow:
+    inset  1px  1px 0 var(--bevel-dark),
+    inset -1px -1px 0 var(--bevel-light);
+  background: #ffffff;
+}
+
+/* =====================================================================
+   Semantic typography (apply on the element itself)
+   ===================================================================== */
+.t-chrome     { font-family: var(--font-ui); font-size: var(--fs-chrome); line-height: var(--lh-tight); -webkit-font-smoothing: none; }
+.t-body       { font-family: var(--font-ui); font-size: var(--fs-body);   line-height: var(--lh-body); }
+.t-title      { font-family: var(--font-ui); font-size: var(--fs-title);  line-height: var(--lh-tight); font-weight: 700; color: #fff; }
+.t-h1         { font-family: var(--font-ui); font-size: var(--fs-h1);     line-height: var(--lh-tight); font-weight: 700; }
+.t-h2         { font-family: var(--font-ui); font-size: var(--fs-h2);     line-height: var(--lh-tight); font-weight: 700; }
+.t-pixel      { font-family: var(--font-pixel); font-size: var(--fs-pixel-display); line-height: 1; letter-spacing: 0; }
+.t-mono       { font-family: var(--font-mono); font-size: var(--fs-mono); line-height: var(--lh-body); }
+.t-disabled   { color: #808080; text-shadow: 1px 1px 0 #ffffff; }

@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;background:#fff;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:18px 20px;width:660px;height:170px;box-sizing:border-box;color:#000}
+.row{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.row label{font-size:11px;width:64px}
+input.xp,select.xp{font:11px Tahoma;background:#fff;border:1px solid;border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px 0 #808080,inset -1px -1px 0 #fff;padding:3px 5px;min-width:160px;outline:none;color:#000}
+input.xp:focus{outline:1px dotted #000;outline-offset:-3px}
+.h{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#999;margin-bottom:10px;font-weight:700}
+.check,.radio{display:inline-flex;align-items:center;gap:6px;font-size:11px}
+.check input,.radio input{margin:0}
+.group{border:1px solid;border-color:#808080 #fff #fff #808080;padding:10px 12px 8px;margin-top:6px;position:relative;font-size:11px}
+.group legend{position:absolute;top:-7px;left:8px;background:#fff;padding:0 4px;font-size:11px}
+</style></head><body>
+<div class="card">
+<div class="h">Form fields — text, select, check, radio, group box</div>
+<div class="row"><label>Name:</label><input class="xp" type="text" value="Sam"></div>
+<div class="row"><label>Role:</label>
+  <select class="xp"><option>Embedded engineer</option></select>
+  <span class="check"><input type="checkbox" checked> Subscribe</span>
+  <span class="radio"><input type="radio" name="r" checked> Yes</span>
+  <span class="radio"><input type="radio" name="r"> No</span>
+</div>
+<fieldset class="group"><legend>Options</legend>Group box · 1 px engraved frame · label cut into the top edge.</fieldset>
+</div>
+</body></html>

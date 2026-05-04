@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:VT323;src:url('../fonts/VT323-Regular.woff2') format('woff2')}
+html,body{margin:0;padding:0;background:#fff;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:18px 20px;width:660px;height:160px;box-sizing:border-box;display:flex;gap:18px;align-items:center}
+.logo{display:flex;align-items:center;gap:10px}
+.dot{width:48px;height:48px;background:url('../assets/logo-8x8.svg') center/contain no-repeat;image-rendering:pixelated}
+.name{font:'VT323',monospace;font-family:VT323;font-size:36px;letter-spacing:2px}
+.btn{font:italic 700 14px Tahoma;color:#fff;background:linear-gradient(180deg,#388438 0%,#6fbf6f 50%,#388438 100%);padding:4px 18px 4px 30px;border-radius:0 16px 16px 0;text-shadow:1px 1px 0 rgba(0,0,0,.4);position:relative;display:inline-block}
+.btn::before{content:"";position:absolute;left:8px;top:50%;transform:translateY(-50%);width:18px;height:18px;background:url('../assets/logo-8x8.svg');background-size:contain;image-rendering:pixelated}
+.h{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#999;margin-bottom:10px;font-weight:700}
+</style></head><body>
+<div class="card" style="display:block">
+<div class="h">Brand mark — 8×8 pixel logo + Start button glyph</div>
+<div style="display:flex;gap:32px;align-items:center;margin-top:14px">
+  <div class="logo"><div class="dot"></div><div class="name">my-desktop</div></div>
+  <div class="btn">start</div>
+  <div style="font-size:11px;color:#666;max-width:200px;line-height:1.4">CMYK 2×2 cells in red / blue / green / yellow. Use as favicon, splash glyph, and inside the Start button.</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;background:#fff;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:16px 18px;width:660px;height:200px;box-sizing:border-box}
+.h{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#999;font-weight:700;margin-bottom:2px}
+.sub{font-size:11px;color:#444;line-height:1.45;margin-bottom:12px;max-width:560px}
+.row{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.sw{border:1px solid #b8b8b8;background:#fff;display:flex;flex-direction:column;overflow:hidden}
+.chip{height:54px;border-bottom:1px solid #b8b8b8}
+.meta{padding:5px 7px 6px;font-size:10px;line-height:1.3}
+.meta b{display:block;font-weight:700;color:#222;font-size:10px;letter-spacing:.2px}
+.meta code{font-family:Consolas,monospace;font-size:9px;color:#666;display:block;margin-top:1px}
+/* Title bar gradient: dark royal blue → mid → light, with subtle highlight at top */
+.titlebar{background:linear-gradient(180deg,#0058e8 0%,#0058e8 8%,#3389f0 50%,#0058e8 92%,#003ec3 100%);}
+/* Start button green: pill-shaped olive→bright green */
+.start{background:linear-gradient(180deg,#5eac56 0%,#3d8b39 50%,#2a6b27 100%);}
+/* Selection / highlight blue (Windows system "Highlight") */
+.select{background:#316ac5;}
+/* Hot-track orange (taskbar/Start hover) */
+.hot{background:linear-gradient(180deg,#ffb84d 0%,#ff8a00 100%);}
+/* Window face / 3D control gray */
+.face{background:#ece9d8;}
+/* Button face / desktop chrome edge */
+.btn{background:linear-gradient(180deg,#fdfdfd 0%,#e2e1d3 100%);border-bottom:1px solid #aca899}
+</style></head><body>
+<div class="card">
+  <div class="h">Colors — Windows XP Luna</div>
+  <div class="sub">Authentic Luna theme accents. Title-bar blue and Start-button green carry the brand; selection blue and hot-track orange handle interaction states; the warm gray "<i>ECE9D8</i>" is the workhorse window face.</div>
+  <div class="row">
+    <div class="sw"><div class="chip titlebar"></div><div class="meta"><b>Title bar</b><code>#0058E8 → #3389F0</code></div></div>
+    <div class="sw"><div class="chip start"></div><div class="meta"><b>Start green</b><code>#5EAC56 → #2A6B27</code></div></div>
+    <div class="sw"><div class="chip select"></div><div class="meta"><b>Selection</b><code>#316AC5</code></div></div>
+    <div class="sw"><div class="chip hot"></div><div class="meta"><b>Hot-track</b><code>#FF8A00</code></div></div>
+    <div class="sw"><div class="chip face"></div><div class="meta"><b>Window face</b><code>#ECE9D8</code></div></div>
+    <div class="sw"><div class="chip btn"></div><div class="meta"><b>Button face</b><code>#FDFDFD → #E2E1D3</code></div></div>
+  </div>
+</div>
+</body></html>

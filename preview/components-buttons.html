@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;background:#fff;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:18px 20px;width:660px;height:140px;box-sizing:border-box}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button.xp{font:11px Tahoma;background:#efede0;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #808080;padding:4px 14px;min-width:75px;cursor:default;color:#000}
+button.xp:hover{border-color:#0058e6 #003c9d #003c9d #0058e6}
+button.xp:active{border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px 0 #808080,inset -1px -1px 0 #fff;padding:5px 13px 3px 15px}
+button.xp.default{outline:1px solid #000;outline-offset:-1px}
+button.xp[disabled]{color:#808080;text-shadow:1px 1px 0 #fff}
+.h{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#999;margin-bottom:10px;font-weight:700}
+</style></head><body>
+<div class="card">
+<div class="h">Buttons — push, default, hover, pressed, disabled</div>
+<div class="row">
+  <button class="xp">OK</button>
+  <button class="xp default">Apply</button>
+  <button class="xp" style="border-color:#0058e6 #003c9d #003c9d #0058e6">Hover</button>
+  <button class="xp" style="border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px 0 #808080,inset -1px -1px 0 #fff;padding:5px 13px 3px 15px">Pressed</button>
+  <button class="xp" disabled>Cancel</button>
+  <button class="xp" style="min-width:0;padding:4px 8px"><span style="font-family:'Lucida Console',monospace;font-size:10px">&#9660;</span></button>
+</div>
+<div style="margin-top:16px;color:#666;font-size:11px">11 px Tahoma · 75 px min-width · engraved bevel · 1 px focus outline</div>
+</div>
+</body></html>

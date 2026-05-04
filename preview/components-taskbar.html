@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;background:#000;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:0;width:660px;height:300px;box-sizing:border-box;background:url('../assets/wallpaper-micro.svg');background-size:32px 32px;image-rendering:pixelated;position:relative}
+.tbar{position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(180deg,#245edc 0%,#3a6ea5 100%);display:flex;align-items:stretch;border-top:1px solid #0c2c8a}
+.start{font:700 13px Tahoma;color:#fff;background:linear-gradient(180deg,#388438 0%,#6fbf6f 50%,#388438 100%);padding:0 18px 0 30px;display:flex;align-items:center;gap:6px;border-right:1px solid #2c6a2c;border-radius:0 12px 12px 0;font-style:italic;text-shadow:1px 1px 0 rgba(0,0,0,.4);position:relative}
+.start::before{content:"";position:absolute;left:8px;top:50%;transform:translateY(-50%);width:14px;height:14px;background:url('../assets/logo-8x8.svg');background-size:contain;image-rendering:pixelated}
+.tasks{flex:1;display:flex;align-items:center;padding:2px 4px;gap:3px}
+.task{font:11px Tahoma;color:#fff;background:linear-gradient(180deg,#3f8cf3,#1f66d9);border:1px solid #003c9d;padding:2px 8px;display:flex;align-items:center;gap:6px;height:22px;box-sizing:border-box;max-width:180px}
+.task img{width:14px;height:14px;image-rendering:pixelated}
+.task.active{background:linear-gradient(180deg,#1f66d9,#3f8cf3);box-shadow:inset 1px 1px 0 #003c9d}
+.tray{display:flex;align-items:center;background:linear-gradient(180deg,#2580e9,#1c5ec0);border-left:1px solid #003c9d;padding:0 10px;color:#fff;font:11px Tahoma;gap:8px}
+.h{position:absolute;top:8px;left:14px;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#fff;font-weight:700;background:rgba(0,0,0,.4);padding:2px 6px}
+</style></head><body>
+<div class="card">
+<div class="h">Taskbar — Start, tasks, tray</div>
+<div class="tbar">
+  <div class="start">start</div>
+  <div class="tasks">
+    <div class="task active"><img src="../assets/icons/notepad.svg" alt="">Resume — Notepad</div>
+    <div class="task"><img src="../assets/icons/folder-open.svg" alt="">projects</div>
+    <div class="task"><img src="../assets/icons/mail.svg" alt="">Inbox</div>
+  </div>
+  <div class="tray">EN<span style="opacity:.6">|</span>3:14 PM</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+html,body{margin:0;padding:0;background:#fff;font-family:Tahoma,sans-serif;-webkit-font-smoothing:none}
+.card{padding:18px 20px;width:660px;height:160px;display:flex;gap:24px;align-items:center;box-sizing:border-box}
+.demo{width:130px;height:80px;background:#efede0;display:flex;align-items:center;justify-content:center;font-size:11px}
+.raised{border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #808080}
+.sunken{border:1px solid;border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px 0 #808080,inset -1px -1px 0 #fff;background:#fff}
+.shadow{box-shadow:4px 4px 0 rgba(0,0,0,.5);background:#ece9d8}
+.cap{font-size:10px;color:#999;text-transform:uppercase;letter-spacing:1px;text-align:center;margin-top:8px}
+</style></head><body>
+<div class="card">
+<div><div class="demo raised">Raised (button)</div><div class="cap">bevel-raised</div></div>
+<div><div class="demo sunken">Sunken (input)</div><div class="cap">bevel-sunken</div></div>
+<div><div class="demo shadow">Window</div><div class="cap">4px 4px 0 / 50% blk</div></div>
+<div style="margin-left:auto;font-size:11px;color:#666;max-width:160px;line-height:1.4">Composite of 1 px highlight + 1 px shadow on each edge. The only allowed corner radius is the 3 px window titlebar top.</div>
+</div>
+</body></html>

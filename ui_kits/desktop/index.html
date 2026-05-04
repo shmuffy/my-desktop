@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-screen-label="01 Desktop">
+<head>
+<meta charset="utf-8">
+<title>Windows XP</title>
+<link rel="icon" href="../../assets/logo-8x8.svg">
+<link rel="stylesheet" href="../../colors_and_type.css">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; }
+  body { font-family: Tahoma, sans-serif; -webkit-font-smoothing: none; }
+  #boot {
+    position: fixed; inset: 0; background: #000; color: #c0c0c0;
+    display: flex; align-items: center; justify-content: center; flex-direction: column;
+    z-index: 999999; font-family: 'VT323', 'Lucida Console', monospace;
+  }
+  #boot .logo { width: 96px; height: 96px; image-rendering: pixelated;
+    background: url('../../assets/logo-8x8.svg') center/contain no-repeat; margin-bottom: 24px; }
+  #boot .name { font-size: 36px; letter-spacing: 4px; color: #fff; }
+  #boot .bar { margin-top: 24px; width: 240px; height: 14px; border: 1px solid #c0c0c0; padding: 1px; }
+  #boot .bar > div { height: 100%; width: 0; background: linear-gradient(90deg,#0058e6,#3f8cf3); transition: width .8s linear; }
+</style>
+</head>
+<body>
+  <div id="boot"><div class="logo"></div><div class="name">Windows<span style="color:#3f8cf3">XP</span></div><div class="bar"><div id="boot-bar"></div></div></div>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="Buttons.jsx"></script>
+  <script type="text/babel" src="DesktopIcon.jsx"></script>
+  <script type="text/babel" src="Window.jsx"></script>
+  <script type="text/babel" src="Taskbar.jsx"></script>
+  <script type="text/babel" src="StartMenu.jsx"></script>
+  <script type="text/babel" src="Apps.jsx"></script>
+  <script type="text/babel" src="Desktop.jsx"></script>
+
+  <script type="text/babel">
+    setTimeout(() => { document.getElementById('boot-bar').style.width = '100%'; }, 50);
+    setTimeout(() => {
+      const boot = document.getElementById('boot');
+      boot.style.transition = 'opacity 200ms steps(4, end)';
+      boot.style.opacity = '0';
+      setTimeout(() => boot.remove(), 250);
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(<Desktop />);
+    }, 1100);
+  </script>
+</body>
+</html>
